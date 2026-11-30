@@ -1,5 +1,0 @@
-﻿projection_year,countries_in_source,countries_with_numeric_tonnage,countries_with_numeric_population,sum_country_projected_tonnes_per_year,sum_country_projected_population,population_weighted_kg_per_capita_per_day_from_total,median_country_per_capita_kg_day,data_status
-2022,217,217,217,2334815688.106297,7957152037.0,0.8039000989469551,0.8859663850917461,World Bank modeled projection; aggregated from country projection records
-2030,217,217,217,2653945102.075106,8506566298.0,0.8547611594055488,0.9783352204660507,World Bank modeled projection; aggregated from country projection records
-2040,217,217,217,3077089437.891654,9119445145.0,0.9244402359548345,1.0771390189078245,World Bank modeled projection; aggregated from country projection records
-2050,217,217,217,3490501002.3034763,9614664021.0,0.9946282494926361,1.1694492715312328,World Bank modeled projection; aggregated from country projection records
