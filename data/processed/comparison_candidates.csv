@@ -1,0 +1,8 @@
+﻿iso3c,country_name,region_id,income_id,msw_total_msw_generation_year,msw_total_msw_generated_tonnes_year,msw_total_msw_generated_kg_per_cap_per_day,composition_msw_food_organic_waste_percent,composition_msw_plastic_percent,waste_collection_coverage_total_percent_of_population,waste_treatment_recycling_percent
+ALB,Albania,Eur. & Cent. Asia,UMIC,2021,754094,0.72094360021276083,0.58099999999999996,9.1999999999999998E-2,0.89200000000000002,0.17333721177405101
+BIH,Bosnia and Herzegovina,Eur. & Cent. Asia,UMIC,2022,1184449,1.0093083884500937,,,0.76,
+HRV,Croatia,Eur. & Cent. Asia,HIC,2022,1844382,1.2919098789783696,0.3135,0.22869999999999999,0.995,0.26090563991323201
+XKX,Kosovo,Eur. & Cent. Asia,UMIC,2022,501000,0.79490438680599618,0.42,0.11,,2.59481037924152E-2
+MKD,North Macedonia,Eur. & Cent. Asia,UMIC,2023,878303,1.3105611808135302,0.45300000000000001,0.13900000000000001,0.77,3.0000000000000001E-3
+SRB,Serbia,Eur. & Cent. Asia,UMIC,2021,2870000,1.1434614346206213,0.4,0.121,,0.18104296490652699
+SVN,Slovenia,Eur. & Cent. Asia,HIC,2022,1064576,1.3804075631753627,0.148587493894283,6.7193880474479994E-2,,0.460925586691394
